@@ -30,13 +30,13 @@
   "publishConfig": {
     "access": "public"
   },
-  "description": "MySQL database driver for AUTO-MAS",
+  "description": "MySQL database driver for MASzuran",
   "mas": {
     "hidden": false,
     "category": "storage",
     "description": {
-      "zh": "为 MAS 存储提供 MySQL 后端",
-      "en": "MySQL backend for MAS storage"
+      "zh": "为 MASzuran 存储提供 MySQL 后端",
+      "en": "MySQL backend for MASzuran storage"
     }
   },
   "autoMas": {
